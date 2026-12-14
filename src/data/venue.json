@@ -1,0 +1,59 @@
+{
+  "brand_name": "SCAVA",
+  "alternate_names": [
+    "SCAVA Café",
+    "Scava Coffee"
+  ],
+  "taglines": [
+    "Coffee. Court. Culture.",
+    "Play more. Stress less.",
+    "Not a cafe. Not just a court. A place for people."
+  ],
+  "legal_entity": "SRI VENKATESWARA GAMING AND CAFEYEE SERVICES",
+  "address_official_as_reported": "D. No. 26-12-1077/3 & 26-12-1077/4, Beside Bharat Petrol Bunk, Kondayapalem Road, Kondayapalem, SPSR Nellore, Andhra Pradesh 524004",
+  "address_alternate_as_reported": "26-12-1077-2, Rajula Complex, Bank Colony, RTO Office Road, Sriharikota Colony, Nellore-524004",
+  "coordinates_unverified": {
+    "latitude": 14.411915,
+    "longitude": 79.97467
+  },
+  "phone": "+91 81063 09567",
+  "email": "hello@scava.in",
+  "website": "https://www.scava.in/",
+  "hours": {
+    "courts": "Every day 05:00–23:00",
+    "cafe_official_site": "Every day 11:00–23:00",
+    "cafe_justdial": "Every day 10:00–23:00"
+  },
+  "court_count": 3,
+  "booking": {
+    "duration_minutes": [
+      30,
+      60,
+      90,
+      120
+    ],
+    "court_options": [
+      1,
+      2,
+      3
+    ],
+    "paddles_and_balls_included": true,
+    "real_booking_url": "TO_VERIFY"
+  },
+  "memberships": [
+    "7 Days / 7 Sessions",
+    "30 Days / 30 Sessions",
+    "365 Days / 365 Sessions"
+  ],
+  "missing_assets": [
+    "official SVG logo",
+    "official palette",
+    "official typefaces",
+    "verified Instagram URL",
+    "verified Facebook/YouTube URLs",
+    "raw WhatsApp URL",
+    "verified Google Maps URL/pin",
+    "venue photography/video"
+  ],
+  "verification_status": "Transcribed from user-supplied Gemini report; verify before publication."
+}

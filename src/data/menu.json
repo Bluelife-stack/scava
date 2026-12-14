@@ -1,0 +1,524 @@
+[
+  {
+    "category": "01 Matcha",
+    "name": "Ceremonial Matcha",
+    "price_inr": 359,
+    "price_display": "₹359",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Ceremonial-grade matcha whisked with hot water and milk. Vegetal, quiet, unsweetened unless asked.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "01 Matcha",
+    "name": "Mango Matcha",
+    "price_inr": 385,
+    "price_display": "₹385",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Matcha shaken cold with mango and milk. Grassy finish, fruit at the top.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "01 Matcha",
+    "name": "Berry Matcha",
+    "price_inr": 385,
+    "price_display": "₹385",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Matcha shaken cold with mixed berries and milk. Tart top, matcha's savoury edge underneath.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "01 Matcha",
+    "name": "Sea Salt Caramel Matcha",
+    "price_inr": 395,
+    "price_display": "₹395",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Matcha over caramel and cold milk with a touch of sea salt. Sweet, salty, bitter, in that order.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "01 Matcha",
+    "name": "Oat Milk / Almond Milk",
+    "price_inr": 80,
+    "price_display": "₹80",
+    "dietary_label_as_reported": "Add-on",
+    "description_as_reported": "Swap dairy for oat or almond. Oat pours creamier, almond stays lighter.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "02 Chocolate Drinks",
+    "name": "Hot Chocolate",
+    "price_inr": 365,
+    "price_display": "₹365",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Dark chocolate melted slowly into warm milk, whisked silky.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "02 Chocolate Drinks",
+    "name": "Cold Chocolate",
+    "price_inr": 380,
+    "price_display": "₹380",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Dark chocolate whisked into cold milk over ice. Rich, spoon-thick, closer to dessert than drink.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "03 Boba Tea",
+    "name": "Classic Boba Tea",
+    "price_inr": 229,
+    "price_display": "₹229",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Milk tea over chewy tapioca pearls. The one that started everything.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "03 Boba Tea",
+    "name": "Red Thai Boba Tea",
+    "price_inr": 349,
+    "price_display": "₹349",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Sweet Thai tea over chewy tapioca pearls. Bright, aromatic, unmistakable.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "03 Boba Tea",
+    "name": "Hong Kong Boba Tea",
+    "price_inr": 349,
+    "price_display": "₹349",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Hong Kong-style milk tea over chewy tapioca pearls. Robust and creamy.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "03 Boba Tea",
+    "name": "Scava Boba Tea",
+    "price_inr": 349,
+    "price_display": "₹349",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "The house boba tea, blended to our own recipe.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Iced Latte",
+    "price_inr": 230,
+    "price_display": "₹230",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Double espresso over cold milk and ice.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Vietnamese Cold Coffee",
+    "price_inr": 300,
+    "price_display": "₹300",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Strong dark coffee over condensed milk and ice.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Scava Cold Coffee",
+    "price_inr": 325,
+    "price_display": "₹325",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "The signature in house cold coffee.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Miloccino Ice Berg",
+    "price_inr": 325,
+    "price_display": "₹325",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "The Miloccino, our own iced coffee.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Biscoff Cold Coffee",
+    "price_inr": 325,
+    "price_display": "₹325",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Cold coffee with Lotus Biscoff and cold milk.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "04 Cold Coffee",
+    "name": "Tiramisu Cold Latte",
+    "price_inr": 335,
+    "price_display": "₹335",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Latte with mascarpone cream, cocoa dust and a coffee soak.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "05 Cold Brew",
+    "name": "Mango Passion Cold Brew",
+    "price_inr": 299,
+    "price_display": "₹299",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Cold brew shaken with mango and passion fruit.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "05 Cold Brew",
+    "name": "Orange Cold Brew",
+    "price_inr": 299,
+    "price_display": "₹299",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Cold brew over fresh orange juice and a strip of peel.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "05 Cold Brew",
+    "name": "Summer Berry Cold Brew",
+    "price_inr": 299,
+    "price_display": "₹299",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Cold brew with mixed berries.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "05 Cold Brew",
+    "name": "Classic Cold Brew",
+    "price_inr": 269,
+    "price_display": "₹269",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Coarse-ground beans, cold water, time.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Espresso",
+    "price_inr": 150,
+    "price_display": "₹150",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Concentrated cream, no milk, no dilution.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Americano",
+    "price_inr": 160,
+    "price_display": "₹160",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Double espresso lengthened with hot water.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Cortado",
+    "price_inr": 180,
+    "price_display": "₹180",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Equal parts espresso and warm milk.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Cappuccino",
+    "price_inr": 240,
+    "price_display": "₹240",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Espresso, steamed milk, thick foam.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Latte",
+    "price_inr": 260,
+    "price_display": "₹260",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Espresso, steamed milk, a thin layer of foam.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Spanish Latte",
+    "price_inr": 280,
+    "price_display": "₹280",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Latte built on condensed milk instead of sugar.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Hot Mocha",
+    "price_inr": 300,
+    "price_display": "₹300",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Espresso, dark chocolate, steamed milk.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "06 Hot Coffee",
+    "name": "Salted Caramel Latte",
+    "price_inr": 330,
+    "price_display": "₹330",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Latte with caramel and a pinch of sea salt.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "07 Non-Veg Mains — Big Plates",
+    "name": "Spinach Mushrooms Butter Chicken Lasagna",
+    "price_inr": 595,
+    "price_display": "₹595",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Pasta sheets layered with spinach and mushrooms, baked in butter chicken sauce in place of ragu. Cheese-topped, bubbling from the oven.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "07 Non-Veg Mains — Big Plates",
+    "name": "Kadai Kodi Rice with Rich Chicken Jus",
+    "price_inr": 485,
+    "price_display": "₹485",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Kadai chicken (onion, capsicum, coarse masala) over rice with a rich chicken jus. Topped with home-tossed soft omelette ribbons.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "07 Non-Veg Mains — Big Plates",
+    "name": "Mexican Fajita",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Veg / Non-Veg Option",
+    "description_as_reported": "₹439 vegetarian / ₹469 non-vegetarian. Grilled vegetables or chicken with peppers and onions in a Mexican fajita spice. Wrap it, or plate it as a share.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "07 Non-Veg Mains — Big Plates",
+    "name": "Grilled Fish with Quinoa Salad",
+    "price_inr": 539,
+    "price_display": "₹539",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Grilled fish over a quinoa salad tossed with fresh vegetables in a light dressing. Simple, so the fish leads.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "08 Veg Mains — Big Plates",
+    "name": "Mushrooms Piratal Herb Rice with Cauliflower Vellai Kurima",
+    "price_inr": 395,
+    "price_display": "₹395",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Chettinad-sautéed mushrooms over Mexican herb rice, paired with cauliflower in a coconut Vellai kurima. Light and creamy, no chilli heat.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "08 Veg Mains — Big Plates",
+    "name": "Broccoli Steak - Arrabbiata Sauce & Corn Salad",
+    "price_inr": 359,
+    "price_display": "₹359",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Thick-cut broccoli seared and finished in an arrabbiata of garlic and red chilli. Served alongside a sweet, crunchy corn salad.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "08 Veg Mains — Big Plates",
+    "name": "Peshawari Dal Makhani - Jeera Rice Bowl",
+    "price_inr": 335,
+    "price_display": "₹335",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Whole black lentils and kidney beans slow-cooked Peshawari style with butter and cream. Served over cumin-tempered rice.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "09 Pastas",
+    "name": "Alfredo Penne",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Veg / Non-Veg Option",
+    "description_as_reported": "₹420 vegetarian / ₹455 chicken or seafood. Penne in a butter, cream and parmesan Alfredo. Choose vegetable, chicken or seafood.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "09 Pastas",
+    "name": "Fusilli Beet Pink Sauce",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Veg / Non-Veg Option",
+    "description_as_reported": "₹420 vegetarian / ₹455 chicken or seafood. Fusilli in a pink sauce built by folding beetroot through a tomato-cream base. Choose vegetable, chicken or seafood.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Mexican Chicken Tacos",
+    "price_inr": 369,
+    "price_display": "₹369",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Mexican-spiced chicken in soft or crisp shells, layered with fresh toppings. A punchy, handheld bite.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Nellore Crispy Burner Chicken",
+    "price_inr": 320,
+    "price_display": "₹320",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Chicken marinated in a bold Nellore-style masala and fried to a charred, smoky edge. Crisp outside, juicy through.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Garlic Parmesan Baked Chicken",
+    "price_inr": 470,
+    "price_display": "₹470",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Chicken baked in a crisp garlic-parmesan crust, keeping the finish light, savoury and cheese-forward.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Chicken Sultana Empanadas",
+    "price_inr": 320,
+    "price_display": "₹320",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Pastry parcels of spiced chicken and sultanas, baked to a flaky shell. Subtle sweetness against the savoury filling.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Mexican Chicken Nachos",
+    "price_inr": 360,
+    "price_display": "₹360",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Tortilla chips loaded with Mexican-spiced chicken and melted cheese. Built for the middle of the table.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Prawn Aglio e Olio Crostini",
+    "price_inr": 470,
+    "price_display": "₹470",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Toasted crostini topped with prawns in aglio e olio. Garlicky, simple, prawn-led.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "10 Non-Veg Starters",
+    "name": "Japanese Egg Takoyaki",
+    "price_inr": 429,
+    "price_display": "₹429",
+    "dietary_label_as_reported": "Non-Vegetarian",
+    "description_as_reported": "Egg and soy batter around a prawn bhurji centre, cooked paniyaram-style, finished with teriyaki.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "Thai Veggie Money Bag Dumplings",
+    "price_inr": 320,
+    "price_display": "₹320",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Thai-spiced vegetables parcelled, tied, and fried to a crackling shell. Served with sesame mayo.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "Makhani Cheese Fritters",
+    "price_inr": 270,
+    "price_display": "₹270",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Cheese and potato mashed with makhani, breadcrumbed and fried golden. Served with more makhani on the side.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "Crispy Burner Paneer",
+    "price_inr": 350,
+    "price_display": "₹350",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Paneer in a char-forward masala, seared to a smoky, blackened edge. Crisp outside, soft inside.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "Crispy Smashed Potatoes (Avocado salsa & mint mayo)",
+    "price_inr": 289,
+    "price_display": "₹289",
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "Potatoes smashed flat, fried to a craggy edge. Served with fresh avocado salsa and a cooling mint mayo.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "French Fries - Classic / Peri Peri",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "₹199 classic / ₹220 peri peri. Golden fries, plain or tossed in a fiery peri peri seasoning.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "11 Veg Starters",
+    "name": "Potato Wedges - Classic / Peri Peri",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Vegetarian",
+    "description_as_reported": "₹199 classic / ₹220 peri peri. Thick-cut wedges fried to a crisp shell with a fluffy centre. Plain, or dusted in peri peri spice.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "12 Gelatos",
+    "name": "Alphonso Mango",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "₹239 / ₹449 (sizes not specified). Ripe mango churned into a milk gelato base. Fruit-forward, unfussy.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "12 Gelatos",
+    "name": "Ferrero Rocher",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "₹239 / ₹449 (sizes not specified). Milk chocolate gelato folded through hazelnut praline and crushed wafer.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "12 Gelatos",
+    "name": "Pistachio",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "₹239 / ₹449 (sizes not specified). Ground pistachio churned into a milk gelato base. Nutty, faintly savoury, no green colouring anywhere.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "12 Gelatos",
+    "name": "Blackcurrant",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "₹239 / ₹449 (sizes not specified). Tart blackcurrant churned into a milk gelato base. Deep purple, a clean palate reset.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "12 Gelatos",
+    "name": "Oreo Fudge",
+    "price_inr": null,
+    "price_display": null,
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "₹239 / ₹449 (sizes not specified). Vanilla gelato ribboned with fudge and crushed chocolate biscuit.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "13 Breakfast",
+    "name": "Espresso French Toast",
+    "price_inr": 415,
+    "price_display": "₹415",
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "Toast soaked in espresso custard and griddled to a caramel edge. Served with a small espresso milk pour.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  },
+  {
+    "category": "14 Salad",
+    "name": "Sunrise Quinoa Bliss",
+    "price_inr": 420,
+    "price_display": "₹420",
+    "dietary_label_as_reported": "Not listed in extract",
+    "description_as_reported": "Quinoa salad crowned with an avocado tartare, lifted with a mango emulsion. Layered, light, fruit-led.",
+    "verification_status": "transcribed_from_user_supplied_Gemini_report"
+  }
+]
